@@ -1,6 +1,6 @@
 {
-  "name": "pino-opentelemetry-transport",
-  "version": "1.1.0",
+  "name": "@swimm/pino-opentelemetry-transport",
+  "version": "1.2.0+swimm",
   "description": "OpenTelemetry transport for Pino",
   "main": "lib/pino-opentelemetry-transport.js",
   "scripts": {
